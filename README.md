@@ -15,4 +15,5 @@ Games (16): guess, rock-paper-scissors, ttt, hangman, wordle, 2048, snake, mines
             c4, blackjack, memory, simon, ships, quiz, pig, hl
 
 Works on Windows (PowerShell native), macOS and Linux.
-Keep catfacts.txt in the same folder as this file for the full 1000 facts
+Keep catfacts.txt in the same folder as the python script for the full 1000 facts
+Note that catfacts.txt isnt in this repository.
