@@ -14,6 +14,6 @@ Shell commands
 Games (16): guess, rock-paper-scissors, ttt, hangman, wordle, 2048, snake, mines,
             c4, blackjack, memory, simon, ships, quiz, pig, hl
 
-Works on Windows (PowerShell native), macOS and Linux.
+Works on Windows (Power-Shell native), macOS and Linux.
 Keep catfacts.txt in the same folder as the python script for the full 1000 facts
-Note that catfacts.txt isnt in this repository.
+Note that catfacts.txt isn't in this repository, It doesn't exist in the repository or any repository
